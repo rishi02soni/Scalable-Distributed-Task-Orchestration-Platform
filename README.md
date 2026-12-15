@@ -27,6 +27,10 @@ A centralized dashboard provides visibility into job execution, worker health, q
 The system is designed around scalability, reliability, fault tolerance, and observability.
 
 ---
+#Live Link : https://scalable-distributed-task-orchestra.vercel.app/
+
+<img width="959" height="511" alt="image" src="https://github.com/user-attachments/assets/857b6969-ded6-40e6-a15f-a48f34ae9be1" />
+
 
 ## Key Features
 

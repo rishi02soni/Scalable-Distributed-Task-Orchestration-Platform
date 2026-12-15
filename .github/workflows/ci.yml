@@ -6,6 +6,10 @@ on:
   pull_request:
     branches: [ "main", "master" ]
 
+defaults:
+  run:
+    shell: bash
+
 jobs:
   backend-test:
     name: Backend Tests & Build
@@ -24,12 +28,12 @@ jobs:
       - name: Run Backend Tests
         run: |
           cd backend
-          mvn test -B
+          mvn -B -ntp clean test
 
       - name: Build Backend Artifact
         run: |
           cd backend
-          mvn clean package -DskipTests -B
+          mvn -B -ntp package -DskipTests
 
       - name: Exercise Kafka, Redis and MongoDB
         run: |
@@ -64,7 +68,7 @@ jobs:
       - name: Install Frontend Dependencies
         run: |
           cd frontend
-          npm install
+          npm ci
 
       - name: Run Vitest Unit Tests
         run: |

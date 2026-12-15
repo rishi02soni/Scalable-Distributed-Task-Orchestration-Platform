@@ -1,0 +1,17 @@
+apiVersion: monitoring.coreos.com/v1
+kind: PodMonitor
+metadata:
+  name: job-processing
+  namespace: job-processing
+  labels:
+    release: monitoring
+spec:
+  selector:
+    matchExpressions:
+      - key: app
+        operator: In
+        values: [backend, worker]
+  podMetricsEndpoints:
+    - port: http
+      path: /actuator/prometheus
+      interval: 10s

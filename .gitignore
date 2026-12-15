@@ -1,24 +1,34 @@
-# Logs
-logs
-*.log
+# Environment variables
+.env
+.env.local
+
+# Build output
+target/
+dist/
+build/
+*.class
+*.tsbuildinfo
+
+# Node dependencies
+node_modules/
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
-pnpm-debug.log*
-lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
-*.local
+# Portable tools & cache
+.tools/
+.mvn/
+*.log
 
-# Editor directories and files
-.vscode/*
-!.vscode/extensions.json
-.idea
+# IDe & Editor
+.idea/
+.vscode/
+*.iml
+*.sublime-project
+*.sublime-workspace
 .DS_Store
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
+Thumbs.db
+
+# Test coveragee
+coverage/
+*.lcov
